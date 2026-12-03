@@ -2,14 +2,28 @@
   "schema": 3,
   "kind": "character_profiles",
   "id": "character",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": {
     "en": "Download Characters",
-    "zh": "下载角色"
+    "zh": "下载角色",
+    "zh-Hant": "下載角色",
+    "ja": "ダウンロードプロファイル",
+    "ko": "다운로드 프로필",
+    "es": "Perfiles de descarga",
+    "pt-BR": "Perfis de download",
+    "fr": "Profils de téléchargement",
+    "de": "Download-Profile"
   },
   "description": {
     "en": "Create and reuse download roles with engine, device, language and storage preferences.",
-    "zh": "通过 AI 创建可复用的下载角色，记住引擎、设备、语言和保存目录。"
+    "zh": "通过 AI 创建可复用的下载角色，记住引擎、设备、语言和保存目录。",
+    "zh-Hant": "透過 AI 建立可重複使用的下載角色，儲存引擎、裝置、語言和儲存位置。",
+    "ja": "エンジン、端末、言語、保存先の設定をまとめたダウンロードプロファイルを作成して再利用できます。",
+    "ko": "엔진, 기기, 언어, 저장 위치 설정을 담은 다운로드 프로필을 만들고 재사용합니다.",
+    "es": "Crea y reutiliza perfiles de descarga con preferencias de motor, dispositivo, idioma y almacenamiento.",
+    "pt-BR": "Crie e reutilize perfis de download com preferências de mecanismo, dispositivo, idioma e armazenamento.",
+    "fr": "Créez et réutilisez des profils de téléchargement avec vos préférences de moteur, d’appareil, de langue et de stockage.",
+    "de": "Legen Sie wiederverwendbare Download-Profile mit Einstellungen für Engine, Gerät, Sprache und Speicherort an."
   },
   "skill": "SKILL.md"
 }
